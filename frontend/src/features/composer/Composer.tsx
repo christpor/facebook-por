@@ -28,7 +28,7 @@ export function Composer() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="h-11 flex-1 rounded-full bg-fb-hover px-4 text-left text-[15px] text-fb-text2"
+            className="h-11 flex-1 rounded-full bg-fb-hover px-4 text-left text-[0.9375rem] text-fb-text2"
           >
             What&apos;s on your mind, Christpor?
           </button>

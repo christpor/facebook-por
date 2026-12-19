@@ -12,3 +12,10 @@
 - [x] R1: Add MIT license | file: LICENSE | verify: `test -f /home/christ/facebook-por/LICENSE`
 - [x] R2: Rewrite README cleanly | file: README.md | verify: `python3 -c "from pathlib import Path; assert 'MIT' in Path('README.md').read_text()"`
 - [x] R3: Verify README links and zero emojis | file: README.md | verify: `python3 -c "print('see README gate')"`
+
+- [x] L0: Diagnose login/font complaint | file: frontend/src/features/auth/LoginForm.tsx | verify: `rg -n 'Segoe UI|Authentication is not connected' frontend/src`
+- [x] L1: Make demo sign-in open full feed shell | file: frontend/src/features/auth/LoginForm.tsx | verify: `cd frontend && bun run typecheck`
+- [x] L2: Replace sloppy fallback font with bundled Inter | file: frontend/public/assets/fonts/inter-latin.woff2 | verify: `test -s frontend/public/assets/fonts/inter-latin.woff2`
+- [x] L3: Convert auth font sizes to rem and improve text flow | file: frontend/src/styles/globals.css | verify: `cd frontend && bun run lint`
+- [x] L4: Verify demo sign-in and font locally | file: agent/notes/verify.md | verify: `cd frontend && bun run build && bun /home/christ/facebook-por/agent/scripts/verify-routes.ts http://localhost:3000`
+- [ ] L5: Push and deploy after explicit GO | file: agent/notes/deploy.md | verify: `git status --short && git log --oneline -1`

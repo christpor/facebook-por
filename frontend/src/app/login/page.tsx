@@ -9,7 +9,7 @@ export default function LoginPage() {
     <AuthShell>
       <LoginBrand />
       <LoginForm />
-      <p className="mt-4 text-center text-[13px] text-fb-text2">
+      <p className="mt-4 text-center text-[0.8125rem] text-fb-text2">
         Educational reconstruction. No real Meta services are connected.
       </p>
     </AuthShell>

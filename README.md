@@ -19,7 +19,7 @@ bun run dev
 
 </details>
 
-Boot: open `http://localhost:3000`. The root redirects to `/login`.
+Boot: open `http://localhost:3000`. The root redirects to `/login`. Submitting the login form opens `/feed` in demo mode after validation; no real account or backend is used.
 
 <details>
 <summary>Deploy to the existing Vercel project</summary>

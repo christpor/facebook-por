@@ -18,13 +18,13 @@ export function PostCard({ post }: { post: SeedPost }) {
         </div>
         <button type="button" aria-label="More options" className="flex h-11 w-11 items-center justify-center rounded-full hover:bg-fb-hover">···</button>
       </header>
-      <p className="px-4 pb-3 text-[15px] leading-relaxed">{post.text}</p>
+      <p className="px-4 pb-3 text-[0.9375rem] leading-relaxed">{post.text}</p>
       {post.image && (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={post.image} alt="Illustration accompanying the post" className="w-full object-cover" loading="lazy" />
       )}
       <div className="mx-4 flex items-center justify-between border-b border-fb-border py-2 text-xs text-fb-text2">
-        <span className="flex items-center gap-1"><span className="flex h-5 w-5 items-center justify-center rounded-full bg-fb-blue text-[10px] text-white"><ThumbsUp size={11} /></span>{post.likes + (liked ? 1 : 0)}</span>
+        <span className="flex items-center gap-1"><span className="flex h-5 w-5 items-center justify-center rounded-full bg-fb-blue text-[0.625rem] text-white"><ThumbsUp size={11} /></span>{post.likes + (liked ? 1 : 0)}</span>
         <span>{post.comments} comments · {post.shares} shares</span>
       </div>
       <div className="grid grid-cols-3 gap-1 p-2">

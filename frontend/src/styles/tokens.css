@@ -12,7 +12,7 @@
   --fb-header-h: 56px;
   --fb-radius: 8px;
   --fb-radius-lg: 12px;
-  --fb-font: "Segoe UI", Helvetica, Arial, sans-serif;
+  --fb-font: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
 :root[data-theme="dark"] {

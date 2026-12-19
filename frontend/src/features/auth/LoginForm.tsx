@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { z } from "zod";
 import { Button } from "@/components/ui/Button";
 import { FacebookLogo } from "@/components/ui/Logo";
@@ -17,9 +18,10 @@ type LoginErrors = Partial<Record<keyof LoginValues, string>>;
 const EMPTY: LoginValues = { email: "", password: "" };
 
 export function LoginForm() {
+  const router = useRouter();
   const [values, setValues] = useState<LoginValues>(EMPTY);
   const [errors, setErrors] = useState<LoginErrors>({});
-  const [status, setStatus] = useState<"idle" | "submitting" | "notice">("idle");
+  const [status, setStatus] = useState<"idle" | "submitting">("idle");
 
   function update(key: keyof LoginValues, value: string) {
     setValues((prev) => ({ ...prev, [key]: value }));
@@ -41,8 +43,8 @@ export function LoginForm() {
     }
     setStatus("submitting");
     window.setTimeout(() => {
-      setStatus("notice");
-    }, 500);
+      router.push("/feed");
+    }, 450);
   }
 
   return (
@@ -58,7 +60,7 @@ export function LoginForm() {
           onChange={(e) => update("email", e.target.value)}
           aria-invalid={Boolean(errors.email)}
         />
-        {errors.email && <p className="text-[12px] text-red-600">{errors.email}</p>}
+        {errors.email && <p className="text-[0.75rem] text-red-600">{errors.email}</p>}
         <label className="sr-only" htmlFor="login-password">Password</label>
         <input
           id="login-password"
@@ -70,17 +72,15 @@ export function LoginForm() {
           onChange={(e) => update("password", e.target.value)}
           aria-invalid={Boolean(errors.password)}
         />
-        {errors.password && <p className="text-[12px] text-red-600">{errors.password}</p>}
+        {errors.password && <p className="text-[0.75rem] text-red-600">{errors.password}</p>}
         <Button type="submit" full disabled={status === "submitting"}>
-          {status === "submitting" ? "Logging in..." : "Log in"}
+          {status === "submitting" ? "Opening demo..." : "Log in"}
         </Button>
       </form>
-      {status === "notice" && (
-        <p role="status" className="mt-3 rounded-md bg-fb-hover px-3 py-2 text-[13px] text-fb-text2">
-          This is an educational UI reconstruction. Authentication is not connected.
-        </p>
-      )}
-      <div className="mt-3 text-center text-[13px]">
+      <p className="mt-3 rounded-md bg-fb-hover px-3 py-2 text-[0.8125rem] text-fb-text2">
+        Demo sign-in opens the local feed shell; no Facebook account is used.
+      </p>
+      <div className="mt-3 text-center text-[0.8125rem]">
         <Link href="/recover" className="hover:underline">Forgotten password?</Link>
       </div>
       <div className="my-4 border-t border-fb-border" />

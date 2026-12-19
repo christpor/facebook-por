@@ -116,7 +116,7 @@ export function AppShell({ title, children, aside }: AppShellProps) {
         <aside className="hidden w-[280px] shrink-0 lg:block xl:w-[320px]">
           <nav aria-label="Facebook shortcuts" className="sticky top-[72px] flex flex-col gap-1 pb-6">
             {LEFT_LINKS.map(({ href, label, icon: Icon }) => (
-              <Link key={href} href={href} className="flex min-h-11 items-center gap-3 rounded-lg px-3 py-2 font-medium text-[15px] hover:bg-fb-hover">
+              <Link key={href} href={href} className="flex min-h-11 items-center gap-3 rounded-lg px-3 py-2 font-medium text-[0.9375rem] hover:bg-fb-hover">
                 <Icon size={28} strokeWidth={1.5} className="text-fb-blue" />
                 <span>{label}</span>
               </Link>
@@ -145,7 +145,7 @@ export function AppShell({ title, children, aside }: AppShellProps) {
 
       <nav aria-label="Mobile tabs" className="fixed inset-x-0 bottom-0 z-40 flex h-14 items-stretch justify-around border-t border-fb-border bg-[var(--fb-surface)] md:hidden">
         {MOBILE_TABS.map(({ href, label, icon: Icon }) => (
-          <Link key={href} href={href} aria-label={label} aria-current={pathname === href ? "page" : undefined} className="flex min-w-[60px] flex-1 flex-col items-center justify-center gap-0.5 text-[10px] text-fb-text2">
+          <Link key={href} href={href} aria-label={label} aria-current={pathname === href ? "page" : undefined} className="flex min-w-[60px] flex-1 flex-col items-center justify-center gap-0.5 text-[0.625rem] text-fb-text2">
             <Icon size={22} strokeWidth={pathname === href ? 2.2 : 1.6} className={pathname === href ? "text-fb-blue" : ""} />
             <span>{label}</span>
           </Link>
