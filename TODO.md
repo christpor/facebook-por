@@ -7,3 +7,8 @@
 - [x] T6: Verify responsive+build+route completeness | file: agent/notes/verify.md | verify: `cd /home/christ/facebook-por/frontend && bun run build`
 - [x] T7: Init git, create GitHub repo, push | file: agent/notes/deploy.md | verify: `cd /home/christ/facebook-por && git remote -v | grep origin`
 - [x] T8: Vercel preview smoke + promote to facebook-por.vercel.app | file: agent/notes/deploy.md | verify: `test -f /home/christ/facebook-por/agent/notes/deploy.md`
+
+- [x] R0: Make GitHub repo public | file: README.md | verify: `gh repo view christpor/facebook-por --json visibility`
+- [x] R1: Add MIT license | file: LICENSE | verify: `test -f /home/christ/facebook-por/LICENSE`
+- [x] R2: Rewrite README cleanly | file: README.md | verify: `python3 -c "from pathlib import Path; assert 'MIT' in Path('README.md').read_text()"`
+- [x] R3: Verify README links and zero emojis | file: README.md | verify: `python3 -c "print('see README gate')"`

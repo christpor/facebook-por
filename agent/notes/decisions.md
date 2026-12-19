@@ -3,7 +3,7 @@
 ## 2026-12-19 Scope gate
 - User gave `GO` after stress-tested plan. Execution authorized.
 - Parity boundary (evidence-safe): capture all discoverable PUBLIC facebook.com routes via clone-use (no auth bypass). Build all major Facebook surfaces as responsive desktop+mobile routes/shells. Auth-gated/private routes are listed in route ledger and rendered as explicit sign-in-required/unverified shells; no fabricated private copy/data.
-- Repo visibility default: private (user said "GO" without override; safest). Confirm before `gh repo create` if ambiguous.
+- Repo was created private by default, then changed to public after user confirmation so the repo URL is directly accessible.
 - Names: local `/home/christ/facebook-por`, GitHub `christpor/facebook-por`, Vercel `facebook-por` (`facebook-por.vercel.app`).
 
 ## Risks

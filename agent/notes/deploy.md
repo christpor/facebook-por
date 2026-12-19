@@ -2,7 +2,7 @@
 
 ## 2026-12-19
 
-- GitHub: https://github.com/christpor/facebook-por (private)
+- GitHub: https://github.com/christpor/facebook-por (public)
 - Vercel project: `facebook-por` (personal scope `porkh377-2742s-projects`)
 - Production: https://facebook-por.vercel.app
 - Preview smoke: https://facebook-g48nptz7p-porkh377-2742s-projects.vercel.app
@@ -13,6 +13,13 @@
 - Draft preview deployed first; `verify-routes.ts` PASS (checked=31 failed=0).
 - Production promoted with `vercel --prod --yes`; `verify-routes.ts` PASS on `https://facebook-por.vercel.app` (checked=31 failed=0).
 - No secrets printed or committed. `.env.local` and `.vercel` are gitignored (verified via `git check-ignore -v`).
+
+## CLI commands used
+```bash
+cd /home/christ/facebook-por/frontend
+NO_UPDATE_NOTIFIER=1 vercel --yes
+NO_UPDATE_NOTIFIER=1 vercel --prod --yes
+```
 
 ## Rollback
 ```bash
