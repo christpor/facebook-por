@@ -16,4 +16,6 @@ Clone facebook.com into a responsive (desktop+mobile) Next.js app with full rout
 - Manual responsive sweep: 375/390/768/1024/1440.
 
 ## LAST SESSION HANDOFF
-- 2026-12-19: Plan approved (GO public+shells). Scaffold created; no capture/build/deploy yet. Next: T0 decisions + T1 frontend scaffold.
+- 2026-12-19: Shipped scaffold, 31 route paths, responsive shells, evidence ledger, GitHub repo (`christpor/facebook-por`, private), Vercel production `https://facebook-por.vercel.app`. Build/lint/typecheck PASS; route sweep PASS locally and on production (checked=31 failed=0).
+- Not verified: source screenshots/pixel parity and logged-in content (facebook.com robots/terms block automated collection); visual screenshots at 375/1440 (no local browser binary); Vercel Git auto-deploy (GitHub Login Connection missing).
+- Next: connect Vercel Git login if desired; provide owned logged-in screenshots/recording to upgrade any auth-shell to evidence-built.

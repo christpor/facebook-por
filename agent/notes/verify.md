@@ -6,6 +6,8 @@
 - `bun run lint`: PASS (no ESLint warnings or errors).
 - `bun run typecheck`: PASS (tsc --noEmit exit 0).
 - `bun ../agent/scripts/verify-routes.ts http://127.0.0.1:43173`: PASS (checked=31 failed=0).
+- `bun ../agent/scripts/verify-routes.ts https://facebook-por.vercel.app`: PASS (checked=31 failed=0).
+- Next.js upgraded to patched 15.5.31 after Vercel blocked 15.3.2; build/lint/typecheck re-run PASS.
 
 ## Not verified
 - Source screenshots and pixel-parity: not captured because facebook.com robots/terms prohibit automated collection. No clone-use `verify_clone.py` manifest produced (no source evidence).
