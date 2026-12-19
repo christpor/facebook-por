@@ -18,4 +18,4 @@
 - [x] L2: Replace sloppy fallback font with bundled Inter | file: frontend/public/assets/fonts/inter-latin.woff2 | verify: `test -s frontend/public/assets/fonts/inter-latin.woff2`
 - [x] L3: Convert auth font sizes to rem and improve text flow | file: frontend/src/styles/globals.css | verify: `cd frontend && bun run lint`
 - [x] L4: Verify demo sign-in and font locally | file: agent/notes/verify.md | verify: `cd frontend && bun run build && bun /home/christ/facebook-por/agent/scripts/verify-routes.ts http://localhost:3000`
-- [ ] L5: Push and deploy after explicit GO | file: agent/notes/deploy.md | verify: `git status --short && git log --oneline -1`
+- [x] L5: Push and deploy after explicit GO | file: agent/notes/deploy.md | verify: `git status --short && git log --oneline -1`

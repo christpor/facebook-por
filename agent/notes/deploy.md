@@ -7,11 +7,14 @@
 - Production: https://facebook-por.vercel.app
 - Preview smoke: https://facebook-g48nptz7p-porkh377-2742s-projects.vercel.app
 - Production deployment host: https://facebook-asz7pu8jq-porkh377-2742s-projects.vercel.app
+- Demo login/font deployment host: https://facebook-ra2ofaiwg-porkh377-2742s-projects.vercel.app
+- Demo login/font commit: `ad71447`
 
 ## Protocol followed
 - `bun run build`, `bun run lint`, `bun run typecheck`: PASS locally.
 - Draft preview deployed first; `verify-routes.ts` PASS (checked=31 failed=0).
 - Production promoted with `vercel --prod --yes`; `verify-routes.ts` PASS on `https://facebook-por.vercel.app` (checked=31 failed=0).
+- Demo login/font production promoted from `ad71447`; local build/font/routes PASS; production alias font HTTP 200, login copy present, and `verify-routes.ts` PASS (checked=31 failed=0).
 - No secrets printed or committed. `.env.local` and `.vercel` are gitignored (verified via `git check-ignore -v`).
 
 ## CLI commands used
@@ -24,7 +27,7 @@ NO_UPDATE_NOTIFIER=1 vercel --prod --yes
 ## Rollback
 ```bash
 cd /home/christ/facebook-por/frontend
-NO_UPDATE_NOTIFIER=1 vercel rollback https://facebook-asz7pu8jq-porkh377-2742s-projects.vercel.app --yes
+NO_UPDATE_NOTIFIER=1 vercel rollback https://facebook-ra2ofaiwg-porkh377-2742s-projects.vercel.app --yes
 ```
 
 ## Notes
