@@ -1,0 +1,9 @@
+- [x] T0: Recon facebook.com public capture constraints | file: agent/notes/decisions.md | verify: `test -f /home/christ/facebook-por/agent/notes/decisions.md`
+- [x] T1: Scaffold frontend+agent+context structure | file: frontend/package.json | verify: `test -f /home/christ/facebook-por/frontend/package.json`
+- [x] T2: Run clone-use key capture + build route ledger | file: agent/route-ledger.md | verify: `test -f /home/christ/facebook-por/agent/route-ledger.md`
+- [x] T3: Implement design tokens, shell, responsive nav | file: frontend/src/styles/tokens.css | verify: `cd /home/christ/facebook-por/frontend && bun run build`
+- [x] T4: Implement public/auth routes (login/reg/recover/help/legal) | file: frontend/src/app/(public)/login/page.tsx | verify: `cd /home/christ/facebook-por/frontend && bun run build`
+- [x] T5: Implement app surfaces (feed/watch/marketplace/groups/profile/messages/notifications/search/settings) | file: frontend/src/app/(app)/feed/page.tsx | verify: `cd /home/christ/facebook-por/frontend && bun run build`
+- [x] T6: Verify responsive+build+route completeness | file: agent/notes/verify.md | verify: `cd /home/christ/facebook-por/frontend && bun run build`
+- [ ] T7: Init git, create GitHub repo, push | file: agent/notes/deploy.md | verify: `cd /home/christ/facebook-por && git remote -v | grep origin`
+- [ ] T8: Vercel preview smoke + promote to facebook-por.vercel.app | file: agent/notes/deploy.md | verify: `test -f /home/christ/facebook-por/agent/notes/deploy.md`

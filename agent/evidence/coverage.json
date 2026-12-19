@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "pending": 0,
+    "captured": 0,
+    "excluded": 1,
+    "failed": 0,
+    "alias": 0
+  },
+  "discovery_done": false,
+  "issues": [],
+  "complete": false
+}

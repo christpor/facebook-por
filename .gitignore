@@ -1,0 +1,24 @@
+# deps/build
+node_modules/
+.next/
+dist/
+out/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# env/secrets
+.env
+.env.*
+!.env.example
+
+# clone evidence (large/local)
+.clone-use/
+agent/evidence/.clone-use/
+agent/evidence/**/raw/
+agent/evidence/**/snapshots/
+
+# os/editor
+.DS_Store
+*.log
+.scratchpad/

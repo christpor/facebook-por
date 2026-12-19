@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "root": "https://www.facebook.com/",
+  "routes": {
+    "https://www.facebook.com/": {
+      "status": "excluded",
+      "key": true,
+      "attempts": 0,
+      "reason": "robots.txt"
+    }
+  },
+  "sitemaps": {},
+  "discovery_done": false
+}
